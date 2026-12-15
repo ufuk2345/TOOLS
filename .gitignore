@@ -1,0 +1,6 @@
+﻿bin/
+obj/
+app_publish/
+publish_out/
+.vs/
+*.user
